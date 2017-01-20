@@ -1,4 +1,2 @@
 # Gameplay Development
-* [Movement]
-* [Economics]
-* [Production]
+* [[Movement]]
