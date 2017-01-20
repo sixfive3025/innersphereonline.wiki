@@ -1,5 +1,5 @@
 ## Game Documentation
-* [[Architecture]]
+* [[How-to]]
 
 ## Gameplay Development
 * [[Movement]]
